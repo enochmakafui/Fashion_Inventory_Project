@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sales Report - Fashion Inventory</title>
+    <!-- INTER FONT IMPORT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="report-container">
+      <h1 class="report-title">Sales Report</h1>
+
+      <!-- Summary Cards -->
+      <div class="summary-cards">
+        <div class="summary-card">
+          <h3>Total Sales</h3>
+          <p class="card-value">$12,450</p>
+          <span class="card-period">This Month</span>
+        </div>
+        <div class="summary-card">
+          <h3>Total Orders</h3>
+          <p class="card-value">156</p>
+          <span class="card-period">This Month</span>
+        </div>
+        <div class="summary-card">
+          <h3>Average Order Value</h3>
+          <p class="card-value">$79.81</p>
+          <span class="card-period">This Month</span>
+        </div>
+        <div class="summary-card">
+          <h3>Top Category</h3>
+          <p class="card-value">Tops</p>
+          <span class="card-period">48 items sold</span>
+        </div>
+      </div>
+
+      <!-- Sales by Category Table -->
+      <div class="report-section">
+        <h2 class="section-heading">Sales by Category</h2>
+        <table class="report-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Items Sold</th>
+              <th>Total Revenue</th>
+              <th>Avg Price</th>
+              <th>Growth</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tops</td>
+              <td>48</td>
+              <td>$2,145.50</td>
+              <td>$44.70</td>
+              <td><span class="growth positive">+12%</span></td>
+            </tr>
+            <tr>
+              <td>Bottoms</td>
+              <td>32</td>
+              <td>$2,890.60</td>
+              <td>$90.33</td>
+              <td><span class="growth positive">+8%</span></td>
+            </tr>
+            <tr>
+              <td>Dresses</td>
+              <td>28</td>
+              <td>$2,450.30</td>
+              <td>$87.51</td>
+              <td><span class="growth positive">+15%</span></td>
+            </tr>
+            <tr>
+              <td>Outerwear</td>
+              <td>22</td>
+              <td>$2,890.50</td>
+              <td>$131.39</td>
+              <td><span class="growth negative">-3%</span></td>
+            </tr>
+            <tr>
+              <td>Footwear</td>
+              <td>26</td>
+              <td>$2,073.10</td>
+              <td>$79.74</td>
+              <td><span class="growth positive">+5%</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Top Products -->
+      <div class="report-section">
+        <h2 class="section-heading">Top Selling Products</h2>
+        <table class="report-table">
+          <thead>
+            <tr>
+              <th>Product Name</th>
+              <th>Category</th>
+              <th>Units Sold</th>
+              <th>Revenue</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Classic White T-Shirt</td>
+              <td>Tops</td>
+              <td>42</td>
+              <td>$839.58</td>
+            </tr>
+            <tr>
+              <td>Blue Denim Jeans</td>
+              <td>Bottoms</td>
+              <td>28</td>
+              <td>$1,399.72</td>
+            </tr>
+            <tr>
+              <td>Black Leather Jacket</td>
+              <td>Outerwear</td>
+              <td>18</td>
+              <td>$1,619.82</td>
+            </tr>
+            <tr>
+              <td>Summer Floral Dress</td>
+              <td>Dresses</td>
+              <td>24</td>
+              <td>$959.76</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
